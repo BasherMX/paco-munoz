@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="Sitio personal de Paco Muñoz en Aguascalientes. Conoce mi forma de trabajar, los encuentros con la comunidad y cómo ponerte en contacto conmigo."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Paco Muñoz · Aguascalientes" />
+    <meta
+      property="og:description"
+      content="Conoce mi forma de trabajar, los encuentros con la comunidad y cómo ponerte en contacto conmigo."
+    />
+    <!-- Al publicar, agrega og:url y og:image con URL HTTPS absolutas del sitio y la imagen autorizada. -->
+    <title>Paco Muñoz — Aguascalientes</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="estilos.css" />
+    <script src="sitio.js" defer></script>
+  </head>
+  <body>
+    <svg
+      class="sr-only"
+      aria-hidden="true"
+      focusable="false"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <symbol id="icono-flecha-derecha" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4Z"
+        />
+      </symbol>
+      <symbol id="icono-flecha-arriba" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12Z"
+        />
+      </symbol>
+    </svg>
+
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+
+    <!-- 1. Cabecera fija al desplazarse -->
+    <header class="header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#inicio"
+          ><span class="monogram" aria-hidden="true">PM</span
+          ><span
+            >Paco Muñoz<sup class="reg" aria-hidden="true">®</sup
+            ><small>AGUASCALIENTES, MX</small></span
+          ></a
+        >
+        <button
+          class="menu"
+          id="menu"
+          type="button"
+          aria-controls="navegacion"
+          aria-expanded="false"
+          hidden
+        >
+          Menú <span aria-hidden="true"></span>
+        </button>
+        <nav class="nav" id="navegacion" aria-label="Navegación principal">
+          <a href="#perfil">Sobre mí</a>
+          <a href="#comunidad">Comunidad</a>
+          <a href="#publicaciones">Publicaciones</a>
+          <a class="nav-contact" href="#contacto"
+            >Contacto
+            <svg class="icon-mdi" aria-hidden="true">
+              <use href="#icono-flecha-derecha" /></svg
+          ></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+      <!-- 2. Portada estática con retrato y banda clara de introducción -->
+      <section class="hero" id="inicio" aria-labelledby="nombre">
+        <div class="hero-stage">
+          <picture class="portrait">
+            <img
+              src="fotos/fondo-hero.jpg"
+              width="864"
+              height="1152"
+              fetchpriority="high"
+              alt=""
+              aria-hidden="true"
+            />
+          </picture>
+          <picture class="portrait-subject">
+            <img
+              src="fotos/paco-recorte.png"
+              width="864"
+              height="1152"
+              fetchpriority="high"
+              alt="Paco Muñoz sentado, con saco azul marino y camisa blanca"
+            />
+          </picture>
+          <div class="wrap hero-headline">
+            <p class="label hero-location">Aguascalientes, México</p>
+            <h1 id="nombre"><span>Paco</span> <span>Muñoz</span></h1>
+            <p class="hero-intro">
+              Creo en estar cerca de la gente de Aguascalientes, escuchar sin
+              prisas y responder con trabajo que se note.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="button button-white"
+                href="https://www.facebook.com/paco.munoz.857954"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Escríbeme en Facebook
+                <svg class="icon-mdi" aria-hidden="true">
+                  <use href="#icono-flecha-derecha" /></svg
+                ><span class="sr-only"> (abre otra pestaña)</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Accesos rápidos -->
+      <nav class="quick" aria-label="Explorar el sitio">
+        <div class="wrap quick-grid">
+          <a href="#perfil"
+            ><small aria-hidden="true">01</small> Sobre mí
+            <svg class="icon-mdi" aria-hidden="true">
+              <use href="#icono-flecha-derecha" /></svg
+          ></a>
+          <a href="#comunidad"
+            ><small aria-hidden="true">02</small> Comunidad
+            <svg class="icon-mdi" aria-hidden="true">
+              <use href="#icono-flecha-derecha" /></svg
+          ></a>
+          <a href="#publicaciones"
+            ><small aria-hidden="true">03</small> Publicaciones
+            <svg class="icon-mdi" aria-hidden="true">
+              <use href="#icono-flecha-derecha" /></svg
+          ></a>
+        </div>
+      </nav>
+
+      <!-- 4. Sobre mí (tres pilares de trabajo) -->
+      <section
+        class="section profile"
+        id="perfil"
+        aria-labelledby="perfil-titulo"
+      >
+        <div class="wrap split">
+          <div class="reveal">
+            <p class="label section-tag">01 / Sobre mí</p>
+            <h2 id="perfil-titulo">Mi forma de trabajar</h2>
+          </div>
+          <div class="reveal profile-copy">
+            <p>
+              Soy Paco Muñoz. Me importa lo que pasa en las colonias de
+              Aguascalientes y lo que viven las familias todos los días. Por eso
+              prefiero la conversación cara a cara: escuchar antes de hablar
+              ayuda a entender qué hace falta y qué podemos resolver juntos.
+            </p>
+            <dl class="values">
+              <div>
+                <dt>Trabajo</dt>
+                <dd>
+                  Dar seguimiento real a lo que se empieza, regresar a la
+                  colonia y hablar claro sobre lo que sí se puede hacer.
+                </dd>
+              </div>
+              <div>
+                <dt>Cercanía</dt>
+                <dd>
+                  Hacer tiempo para escuchar en la calle o por mensaje, también
+                  cuando hay diferencias.
+                </dd>
+              </div>
+              <div>
+                <dt>Convicción</dt>
+                <dd>
+                  Cumplir la palabra con hechos y reconocer cuando algo necesita
+                  corregirse.
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Galería de comunidad (material documental local) -->
+      <section
+        class="section community"
+        id="comunidad"
+        aria-labelledby="comunidad-titulo"
+      >
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <p class="label section-tag">02 / Comunidad</p>
+              <h2 id="comunidad-titulo">Trabajo en comunidad</h2>
+            </div>
+            <p>
+              Encuentros reales, saludos y conversaciones compartidas con
+              vecinas y vecinos de Aguascalientes.
+            </p>
+          </div>
+          <div class="gallery">
+            <figure class="tile tile-portrait reveal">
+              <img
+                src="fotos/posada.jpg"
+                width="377"
+                height="567"
+                loading="lazy"
+                decoding="async"
+                alt="Paco Muñoz con camisa azul conversa con asistentes a una posada"
+              />
+              <figcaption>
+                <span class="label">Tradiciones · Aguascalientes</span
+                ><strong>Posadas en las colonias</strong>
+                <p>
+                  Una tarde para convivir con las familias, saludar sin prisas y
+                  platicar sobre cómo cerraron el año.
+                </p>
+              </figcaption>
+            </figure>
+            <figure class="tile tile-crop reveal">
+              <img
+                src="fotos/reunion.jpg"
+                width="567"
+                height="319"
+                loading="lazy"
+                decoding="async"
+                alt="Grupo de asistentes posa en un espacio de reunión"
+              />
+              <figcaption>
+                <span class="label">Encuentros</span
+                ><strong>Mesas de escucha vecinal</strong>
+                <p>
+                  Reunión con vecinas y vecinos para revisar pendientes de la
+                  zona y acordar los siguientes pasos.
+                </p>
+              </figcaption>
+            </figure>
+            <figure class="tile tile-crop reveal">
+              <img
+                src="fotos/convivencia.jpg"
+                width="567"
+                height="317"
+                loading="lazy"
+                decoding="async"
+                alt="Personas reunidas en un espacio iluminado de azul"
+              />
+              <figcaption>
+                <span class="label">Convivencia</span
+                ><strong>Tardes para agradecer</strong>
+                <p>
+                  Un encuentro sencillo para convivir entre familias y
+                  fortalecer la confianza de vernos cara a cara.
+                </p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Notas y reflexiones en tarjetas editoriales equilibradas -->
+      <section
+        class="section posts"
+        id="publicaciones"
+        aria-labelledby="publicaciones-titulo"
+      >
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <p class="label section-tag">03 / Publicaciones</p>
+              <h2 id="publicaciones-titulo">Notas y reflexiones</h2>
+            </div>
+            <p>
+              Apuntes breves sobre escuchar, agradecer y trabajar con constancia
+              por nuestra ciudad.
+            </p>
+          </div>
+          <div class="post-grid">
+            <article class="post-card reveal">
+              <div class="post-meta">
+                <span class="post-number">01</span>
+                <span class="label">Tradiciones</span>
+              </div>
+              <h3>El valor de encontrarnos en las colonias</h3>
+              <p>
+                Gracias a quienes nos invitaron a sus posadas. Entre saludos y
+                conversaciones, estas fechas nos recuerdan que la comunidad se
+                cuida cuando nos conocemos por nombre y nos escuchamos con
+                respeto.
+              </p>
+            </article>
+
+            <article class="post-card reveal">
+              <div class="post-meta">
+                <span class="post-number">02</span>
+                <span class="label">Comunidad</span>
+              </div>
+              <h3>Escuchar primero, suponer nunca</h3>
+              <p>
+                Agradezco a quienes se toman unos minutos para compartir sus
+                inquietudes y sus ideas conmigo. Preguntar y escuchar de frente
+                evita dar por hecho lo que otras personas necesitan.
+              </p>
+            </article>
+
+            <article class="post-card reveal">
+              <div class="post-meta">
+                <span class="post-number">03</span>
+                <span class="label">Reflexión</span>
+              </div>
+              <h3>Perseverar también es saber corregir</h3>
+              <p>
+                Para mí, la constancia no es repetir lo mismo. Es seguir
+                trabajando todos los días, aprender de lo que no sale bien y
+                tener la disposición de ajustar el paso cuando hace falta.
+              </p>
+            </article>
+
+            <article class="post-card reveal">
+              <div class="post-meta">
+                <span class="post-number">04</span>
+                <span class="label">Aguascalientes</span>
+              </div>
+              <h3>Cuidar lo que nos une como vecinos</h3>
+              <p>
+                Cuando una colonia mantiene vivos sus parques, sus canchas y el
+                trato amable entre familias, toda la ciudad gana. El trabajo
+                diario empieza cuidando lo que compartimos.
+              </p>
+            </article>
+
+            <!-- Incrustación oficial de Facebook en columna 3 -->
+            <div class="post-card fb-card reveal">
+              <div class="post-meta">
+                <span class="label">En vivo · Facebook</span>
+                <a
+                  class="fb-mini-link"
+                  href="https://www.facebook.com/paco.munoz.857954"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Abrir
+                  <svg class="icon-mdi" aria-hidden="true">
+                    <use href="#icono-flecha-derecha" /></svg
+                  ><span class="sr-only"> (abre otra pestaña)</span></a
+                >
+              </div>
+              <iframe
+                class="fb-iframe"
+                title="Publicaciones recientes de Paco Muñoz en Facebook"
+                src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fpaco.munoz.857954&tabs=timeline&width=340&height=420&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false"
+                width="340"
+                height="420"
+                loading="lazy"
+                allow="
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  picture-in-picture;
+                  web-share;
+                "
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Contacto de alto contraste -->
+      <section
+        class="section contact"
+        id="contacto"
+        aria-labelledby="contacto-titulo"
+      >
+        <div class="wrap split contact-grid">
+          <div class="reveal">
+            <p class="label">04 / Contacto</p>
+            <h2 id="contacto-titulo">Hablemos</h2>
+          </div>
+          <div class="reveal contact-copy">
+            <p>
+              Si tienes una inquietud en tu colonia, una idea para tu comunidad
+              o algo que quieras contarme, escríbeme directo en Facebook.
+            </p>
+            <div class="actions">
+              <a
+                class="button button-white"
+                href="https://www.facebook.com/paco.munoz.857954"
+                rel="noopener noreferrer"
+                target="_blank"
+                >Facebook
+                <svg class="icon-mdi" aria-hidden="true">
+                  <use href="#icono-flecha-derecha" /></svg
+                ><span class="sr-only"> (abre otra pestaña)</span></a
+              >
+            </div>
+            <p class="contact-note">
+              Por tu seguridad, evita enviar documentos o datos sensibles por
+              mensaje.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 8. Pie de página minimalista -->
+    <footer class="footer">
+      <div class="wrap footer-row">
+        <p>
+          <span class="reg" aria-hidden="true">©</span> ·
+          <strong>Paco Muñoz</strong> · Aguascalientes ·
+          <span id="anio-actual">2026</span>
+        </p>
+        <div class="footer-links">
+          <button type="button" class="privacy-btn" id="abrir-privacidad">
+            Privacidad
+          </button>
+          <a href="#inicio" class="back"
+            >Volver arriba
+            <svg class="icon-mdi" aria-hidden="true">
+              <use href="#icono-flecha-arriba" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="wrap footer-meta">
+        <p class="note">Sitio personal. No es un portal gubernamental.</p>
+        <p class="design-credit">
+          Designed by
+          <a
+            href="https://basher-mx.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Basher<span class="sr-only"> (abre otra pestaña)</span></a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <!-- Modal pequeño de privacidad -->
+    <dialog
+      class="modal"
+      id="modal-privacidad"
+      aria-labelledby="modal-privacidad-titulo"
+    >
+      <div class="modal-head">
+        <h3 id="modal-privacidad-titulo">Aviso de privacidad</h3>
+        <button
+          type="button"
+          class="modal-close"
+          id="cerrar-privacidad"
+          aria-label="Cerrar aviso"
+        >
+          ×
+        </button>
+      </div>
+      <p>
+        Este sitio no utiliza formularios, cookies ni analítica propia. Al abrir
+        Facebook, sales del sitio y se aplican las políticas de esa plataforma.
+      </p>
+    </dialog>
+  </body>
+</html>
